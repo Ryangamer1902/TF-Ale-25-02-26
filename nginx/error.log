@@ -1,0 +1,4 @@
+2026/02/25 21:24:54 [crit] 11962#11962: *2 stat() "/home/faat/TF01/website/" failed (13: Permission denied), client: 127.0.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost"
+2026/02/25 21:24:54 [crit] 11962#11962: *2 stat() "/home/faat/TF01/website/" failed (13: Permission denied), client: 127.0.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost"
+2026/02/25 21:24:54 [crit] 11962#11962: *2 stat() "/home/faat/TF01/website/404.html" failed (13: Permission denied), client: 127.0.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost"
+2026/02/25 21:24:54 [crit] 11962#11962: *2 stat() "/home/faat/TF01/website/404.html" failed (13: Permission denied), client: 127.0.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost"
